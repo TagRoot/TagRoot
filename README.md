@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/tagroot-logo.png" width="180">
+  <img src="assets/tagroot-logo.png" width="360">
 </p>
